@@ -19,10 +19,10 @@
 <body>
 <main>
   <h1>Политика конфиденциальности Salih.kg</h1>
-  <p class="muted">Действует с 22 ноября 2026 года · <a href="#en">English version below</a></p>
+  <p class="muted">Действует с 27 ноября 2026 года (добавлен раздел о постах и уведомлениях о них) · <a href="#en">English version below</a></p>
 
   <h2>Коротко</h2>
-  <p>Salih.kg — приложение для зикров, дуа и хадисов. В нём нет рекламы, нет отслеживания и аналитики, оно не собирает контакты, местоположение, e-mail или номер телефона. Почти всё хранится только на вашем телефоне. На сервер попадает только то, что нужно для рейтинга.</p>
+  <p>Salih.kg — приложение для зикров, дуа и хадисов. В нём нет рекламы, нет отслеживания и аналитики, оно не собирает контакты, местоположение, e-mail или номер телефона — кроме контакта, который вы сами захотите оставить в «Написать нам», чтобы получить ответ. Почти всё хранится только на вашем телефоне. На сервер попадает только то, что нужно для рейтинга.</p>
 
   <h2>Какие данные мы храним на сервере</h2>
   <p>Чтобы работал рейтинг, приложение создаёт анонимный аккаунт и хранит в Google Firebase (Cloud Firestore и Cloud Functions, регион europe-west3, Франкфурт):</p>
@@ -36,17 +36,33 @@
   </ul>
   <p>Если вы включили «скрыть меня из рейтинга», ваше имя и награды не видны другим пользователям (награды при этом входят в общий счёт вашей мечети).</p>
 
+  <h2>Посты, «Аминь» и уведомления о постах</h2>
+  <p>Посты в разделе «Посты» публикует команда Salih.kg; их тексты и фото хранятся в Google Firebase (Cloud Firestore и Cloud Storage) и открыты для чтения всем, без входа. Приложение сохраняет загруженные посты и фото на телефоне, чтобы их можно было читать без интернета.</p>
+  <ul>
+    <li><b>«🤲 Аминь»</b>: когда вы нажимаете «Аминь» под постом, мы храним отметку с вашим анонимным идентификатором и временем — только чтобы засчитать один «Аминь» на человека. Другим пользователям видно лишь общее число.</li>
+    <li><b>Уведомления «Новые посты»</b> (выключены по умолчанию): если вы их включите, мы храним push-токен телефона (служебный адрес для доставки уведомлений) и язык приложения, чтобы присылать посты на вашем языке. Уведомления доставляет сервис Expo (650 Industries, Inc.) через Firebase Cloud Messaging (Google) на Android и Apple Push Notification service на iPhone. Если выключить уведомления, токен удаляется с сервера.</li>
+  </ul>
+
+  <h2>Поддержка: «Написать нам» и Telegram-бот</h2>
+  <p>Писать нам не обязательно. Если вы пишете, мы храним сообщения у себя в Google Firebase (тот же регион europe-west3) и пересылаем их команде Salih.kg в Telegram, чтобы ответить:</p>
+  <ul>
+    <li><b>«Написать нам» в приложении</b>: тип сообщения (вопрос, ошибка, предложение), ваш текст, язык приложения и его версия, ваш анонимный идентификатор и имя в рейтинге, а также контакт для ответа (WhatsApp, Telegram, номер телефона или почта) — только если вы сами его указали. Это поле необязательное, и мы используем его только чтобы ответить на ваше сообщение;</li>
+    <li><b>бот поддержки в Telegram</b>: ваш Telegram ID, имя и @username из профиля Telegram, выбранный язык, тип сообщения, текст ваших сообщений и наших ответов. Фото и файлы пересылаются через Telegram и остаются на серверах Telegram; у нас хранится только их служебный номер. Пользование Telegram регулируется <a href="https://telegram.org/privacy">политикой Telegram</a>.</li>
+  </ul>
+  <p>Сообщения поддержки удаляются автоматически через 12 месяцев. Сообщения из приложения удаляются и раньше — вместе с аккаунтом. Чтобы удалить переписку с ботом раньше, напишите об этом боту или на почту ниже.</p>
+
   <h2>Что остаётся только на телефоне</h2>
-  <p>Прогресс зикров, статистика по дням, значки и уровень, ваши собственные зикры, настройки (язык, тема, размер текста, вибрация) и время напоминания. Эти данные никуда не отправляются. Напоминания — локальные уведомления телефона, без push-сервера.</p>
+  <p>Прогресс зикров, статистика по дням, значки и уровень, ваши собственные зикры, избранное, учёт каза-намазов, чтение Корана (последнее место, закладки, прочитанные страницы и календарь чтения), настройки (язык, тема, размер текста, вибрация) и настройки уведомлений. Эти данные никуда не отправляются. Напоминания об азкарах, 700 зикрах и пятнице — локальные уведомления телефона, без push-сервера; время намазов для них считается на телефоне, без определения местоположения. Push с сервера приходит только о новых постах, если вы его включили.</p>
+  <p>Тексты Корана и переводов встроены в приложение. Раз в неделю приложение спрашивает у QuranEnc.com (источник переводов) номер последней версии перевода, чтобы сообщить о новой. В этом запросе нет ваших данных — только название перевода; QuranEnc.com, как любой сайт, видит IP-адрес запроса.</p>
 
   <h2>Зачем</h2>
   <p>Только чтобы показывать рейтинг и защищать его от накрутки. Мы не продаём и не передаём данные третьим лицам, не используем их для рекламы и не строим профили пользователей.</p>
 
   <h2>Кто обрабатывает данные</h2>
-  <p>Данные хранит Google Firebase как обработчик по нашему поручению. Подробнее: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>. Данные передаются в зашифрованном виде (HTTPS).</p>
+  <p>Данные хранит Google Firebase как обработчик по нашему поручению. Подробнее: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>. Уведомления о постах доставляет Expo (<a href="https://expo.dev/privacy">expo.dev/privacy</a>) через Google и Apple. Сообщения поддержки доставляет Telegram. Данные передаются в зашифрованном виде (HTTPS).</p>
 
   <h2>Сколько храним и как удалить</h2>
-  <p>Данные хранятся, пока существует ваш аккаунт. Удалить всё можно в любой момент в приложении: <b>Настройки → Удалить аккаунт и данные</b>. Профиль в рейтинге, служебные сведения, членство в мечети, ваши сообщения о мечетях и анонимный аккаунт удаляются с сервера сразу, а данные на телефоне стираются. Если приложение уже удалено с телефона, напишите нам — удалим вручную (инструкция: <a href="../delete-account/">страница удаления аккаунта</a>).</p>
+  <p>Данные хранятся, пока существует ваш аккаунт. Удалить всё можно в любой момент в приложении: <b>Настройки → Удалить аккаунт и данные</b>. Профиль в рейтинге, служебные сведения, членство в мечети, ваши сообщения о мечетях и «Написать нам», отметки «Аминь», push-токен и анонимный аккаунт удаляются с сервера сразу, а данные на телефоне стираются. Если приложение уже удалено с телефона, напишите нам — удалим вручную (инструкция: <a href="../delete-account/">страница удаления аккаунта</a>).</p>
 
   <h2>Дети</h2>
   <p>Приложение подходит для любого возраста. Мы не собираем сознательно персональные данные детей; имя в рейтинге можно указать любое.</p>
@@ -55,16 +71,16 @@
   <p>Если политика изменится, мы обновим эту страницу и дату вверху.</p>
 
   <h2>Контакты</h2>
-  <p>Вопросы о данных и запросы на удаление: <b>salih.app.kg@gmail.com</b>.</p>
+  <p>Вопросы о данных и запросы на удаление: наш бот в Telegram <a href="https://t.me/salihkg_bot">@salihkg_bot</a> или почта <b>salih.app.kg@gmail.com</b>.</p>
 
   <hr>
 
   <section id="en" lang="en">
     <h1>Salih.kg Privacy Policy</h1>
-    <p class="muted">Effective 22 November 2026</p>
+    <p class="muted">Effective 27 November 2026 (posts and post notifications added)</p>
 
     <h2>In short</h2>
-    <p>Salih.kg is an app for dhikr, duas and hadith. It has no ads, no tracking and no analytics, and it does not collect contacts, location, e-mail or phone numbers. Almost everything stays on your phone; only what the leaderboard needs reaches the server.</p>
+    <p>Salih.kg is an app for dhikr, duas and hadith. It has no ads, no tracking and no analytics, and it does not collect contacts, location, e-mail or phone numbers — except a contact you choose to leave in "Write to us" to get a reply. Almost everything stays on your phone; only what the leaderboard needs reaches the server.</p>
 
     <h2>What we store on the server</h2>
     <p>For the leaderboard, the app creates an anonymous account and stores in Google Firebase (Cloud Firestore and Cloud Functions, region europe-west3, Frankfurt):</p>
@@ -78,17 +94,33 @@
     </ul>
     <p>If you choose to hide yourself, your name and rewards are not shown to other users (your rewards still count towards your mosque's total).</p>
 
+    <h2>Posts, "Amin" and post notifications</h2>
+    <p>Posts in the "Posts" section are published by the Salih.kg team; their text and photos are stored in Google Firebase (Cloud Firestore and Cloud Storage) and anyone can read them without signing in. The app keeps loaded posts and photos on the phone so they can be read offline.</p>
+    <ul>
+      <li><b>"🤲 Amin"</b>: when you tap "Amin" under a post, we store a mark with your anonymous ID and the time, only so that each person counts once. Other users see only the total.</li>
+      <li><b>"New posts" notifications</b> (off by default): if you turn them on, we store your phone's push token (a technical address for delivering notifications) and the app language, to send you posts in your language. Notifications are delivered by Expo (650 Industries, Inc.) through Firebase Cloud Messaging (Google) on Android and the Apple Push Notification service on iPhone. Turning them off removes the token from the server.</li>
+    </ul>
+
+    <h2>Support: "Write to us" and the Telegram bot</h2>
+    <p>Writing to us is optional. If you do, we store the messages in Google Firebase (the same europe-west3 region) and forward them to the Salih.kg team on Telegram so we can answer:</p>
+    <ul>
+      <li><b>"Write to us" in the app</b>: the message type (question, bug, idea), your text, the app's language and version, your anonymous ID and leaderboard name, and a contact for the reply (WhatsApp, Telegram, phone number or e-mail) only if you entered one. That field is optional and is used only to answer your message;</li>
+      <li><b>the Telegram support bot</b>: your Telegram ID, name and @username from your Telegram profile, the language you chose, the message type, the text of your messages and of our replies. Photos and files are forwarded through Telegram and stay on Telegram's servers; we keep only their reference number. Your use of Telegram is governed by <a href="https://telegram.org/privacy">Telegram's privacy policy</a>.</li>
+    </ul>
+    <p>Support messages are deleted automatically after 12 months. Messages from the app are deleted earlier together with your account. To have your bot conversation deleted sooner, ask the bot or write to the e-mail below.</p>
+
     <h2>What stays on your phone</h2>
-    <p>Dhikr progress, day-by-day statistics, badges and level, your own dhikr, settings (language, theme, text size, haptics) and the reminder time. These are never sent anywhere. Reminders are local notifications on your phone; there is no push server.</p>
+    <p>Dhikr progress, daily statistics, badges and level, your own dhikr, favorites, the qaza prayer tracker, Quran reading (last place, bookmarks, pages read and the reading calendar), settings (language, theme, text size, haptics) and notification settings. This data is never sent anywhere. Reminders for adhkar, the 700 dhikr and Friday are local phone notifications with no push server; the prayer times for them are calculated on the phone, without your location. The only push from the server is about new posts, if you turned it on.</p>
+    <p>The Quran and its translations are built into the app. Once a week the app asks QuranEnc.com (the source of the translations) for the latest version number of a translation, to tell you about a new one. The request carries none of your data, only the translation's name; like any website, QuranEnc.com sees the request's IP address.</p>
 
     <h2>Why</h2>
     <p>Only to show the leaderboard and protect it from cheating. We do not sell or share data with third parties, do not use it for advertising and do not build user profiles.</p>
 
     <h2>Who processes the data</h2>
-    <p>Google Firebase stores the data as a processor on our behalf: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>. Data is encrypted in transit (HTTPS).</p>
+    <p>Google Firebase stores the data as a processor on our behalf: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>. Post notifications are delivered by Expo (<a href="https://expo.dev/privacy">expo.dev/privacy</a>) through Google and Apple. Support messages are delivered by Telegram. Data is encrypted in transit (HTTPS).</p>
 
     <h2>Retention and deletion</h2>
-    <p>Data is kept while your account exists. You can delete everything at any time in the app: <b>Settings → Delete account and data</b>. The leaderboard profile, the technical records, your mosque membership, your mosque messages and the anonymous account are removed from the server immediately, and the data on the phone is erased. If you have already uninstalled the app, write to us and we will delete it manually (see the <a href="../delete-account/">account deletion page</a>).</p>
+    <p>Data is kept while your account exists. You can delete everything at any time in the app: <b>Settings → Delete account and data</b>. The leaderboard profile, the technical records, your mosque membership, your mosque and "Write to us" messages, your "Amin" marks, the push token and the anonymous account are removed from the server immediately, and the data on the phone is erased. If you have already uninstalled the app, write to us and we will delete it manually (see the <a href="../delete-account/">account deletion page</a>).</p>
 
     <h2>Children</h2>
     <p>The app is suitable for all ages. We do not knowingly collect personal data from children; any name can be used on the leaderboard.</p>
@@ -97,7 +129,7 @@
     <p>If this policy changes, we will update this page and the date above.</p>
 
     <h2>Contact</h2>
-    <p>Questions about data and deletion requests: <b>salih.app.kg@gmail.com</b>.</p>
+    <p>Questions about data and deletion requests: our Telegram bot <a href="https://t.me/salihkg_bot">@salihkg_bot</a> or e-mail <b>salih.app.kg@gmail.com</b>.</p>
   </section>
 </main>
 </body>
