@@ -19,10 +19,10 @@
 <body>
 <main>
   <h1>Политика конфиденциальности Salih.kg</h1>
-  <p class="muted">Действует с 28 ноября 2026 года (добавлены модерация и сообщения от команды) · <a href="#en">English version below</a></p>
+  <p class="muted">Действует с 1 декабря 2026 года (добавлен раздел «Даават») · <a href="#en">English version below</a></p>
 
   <h2>Коротко</h2>
-  <p>Salih.kg — приложение для зикров, дуа и хадисов. В нём нет рекламы, нет отслеживания и аналитики, оно не собирает контакты, местоположение, e-mail или номер телефона — кроме контакта, который вы сами захотите оставить в «Написать нам», чтобы получить ответ. Почти всё хранится только на вашем телефоне. На сервер попадает только то, что нужно для рейтинга.</p>
+  <p>Salih.kg — приложение для зикров, дуа и хадисов. В нём нет рекламы, нет отслеживания и аналитики, оно не собирает контакты, местоположение, e-mail или номер телефона — кроме контакта, который вы сами захотите оставить в «Написать нам», чтобы получить ответ, и ФИО с номером телефона, если вы сами запишетесь на даават. Почти всё хранится только на вашем телефоне. На сервер попадает только то, что нужно для рейтинга.</p>
 
   <h2>Какие данные мы храним на сервере</h2>
   <p>Чтобы работал рейтинг, приложение создаёт анонимный аккаунт и хранит в Google Firebase (Cloud Firestore и Cloud Functions, регион europe-west3, Франкфурт):</p>
@@ -41,6 +41,14 @@
   <ul>
     <li><b>«🤲 Аминь»</b>: когда вы нажимаете «Аминь» под постом, мы храним отметку с вашим анонимным идентификатором и временем — только чтобы засчитать один «Аминь» на человека. Другим пользователям видно лишь общее число.</li>
     <li><b>Push-уведомления</b>: если вы разрешили приложению уведомления, мы храним push-токен телефона (служебный адрес для доставки уведомлений), язык приложения и отметку, включены ли «Новые посты» (по умолчанию выключены). Токен нужен для сообщений от команды Salih.kg и — если вы их включили — для уведомлений о новых постах на вашем языке. Уведомления доставляет сервис Expo (650 Industries, Inc.) через Firebase Cloud Messaging (Google) на Android и Apple Push Notification service на iPhone. Если запретить уведомления в настройках телефона, токен удаляется с сервера.</li>
+  </ul>
+
+  <h2>Даават</h2>
+  <p>Записываться на даават (выход на 3 дня, 40 дней или 4 месяца) не обязательно. Если вы записываетесь, мы храним в Google Firebase (регион europe-west3) ваши <b>ФИО, номер телефона</b>, выбранные сроки, выбранную мечеть (или отметку «Не состою в мечети»), язык приложения, время заявки и ваш анонимный идентификатор. Эти данные нужны только для того, чтобы люди из одной мечети могли связаться друг с другом и договориться о выходе.</p>
+  <ul>
+    <li><b>Кто видит ФИО и номер:</b> участники даавата из той же мечети (они тоже записались в эту мечеть) и команда Salih.kg. Остальным пользователям видно только количество записавшихся по мечетям и сокращённое имя («Азамат Т.») со сроками.</li>
+    <li><b>Если вы «Не состоите в мечети»:</b> другие пользователи видят только сокращённое имя и сроки и могут пригласить вас в группу своей мечети. Ваши ФИО и номер станут видны группе мечети, только если вы сами примете приглашение. В приглашении хранится, из какой мечети и от кого оно (сокращённое имя пригласившего).</li>
+    <li>Перед отправкой заявки приложение просит вашего согласия. Изменить или отменить заявку можно в любой момент: «Даават» → «Изменить» → «Отменить заявку» — тогда ФИО и номер удаляются с сервера сразу.</li>
   </ul>
 
   <h2>Модерация и сообщения от команды</h2>
@@ -65,7 +73,7 @@
   <p>Данные хранит Google Firebase как обработчик по нашему поручению. Подробнее: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>. Уведомления о постах доставляет Expo (<a href="https://expo.dev/privacy">expo.dev/privacy</a>) через Google и Apple. Сообщения поддержки доставляет Telegram. Данные передаются в зашифрованном виде (HTTPS).</p>
 
   <h2>Сколько храним и как удалить</h2>
-  <p>Данные хранятся, пока существует ваш аккаунт. Удалить всё можно в любой момент в приложении: <b>Настройки → Удалить аккаунт и данные</b>. Профиль в рейтинге, служебные сведения, членство в мечети, ваши сообщения о мечетях и «Написать нам», отметки «Аминь», push-токен, сообщения от команды и анонимный аккаунт удаляются с сервера сразу, а данные на телефоне стираются. Если приложение уже удалено с телефона, напишите нам — удалим вручную (инструкция: <a href="../delete-account/">страница удаления аккаунта</a>).</p>
+  <p>Данные хранятся, пока существует ваш аккаунт. Удалить всё можно в любой момент в приложении: <b>Настройки → Удалить аккаунт и данные</b>. Профиль в рейтинге, служебные сведения, членство в мечети, ваши сообщения о мечетях и «Написать нам», отметки «Аминь», push-токен, сообщения от команды, заявка на даават и приглашения и анонимный аккаунт удаляются с сервера сразу, а данные на телефоне стираются. Если приложение уже удалено с телефона, напишите нам — удалим вручную (инструкция: <a href="../delete-account/">страница удаления аккаунта</a>).</p>
 
   <h2>Дети</h2>
   <p>Приложение подходит для любого возраста. Мы не собираем сознательно персональные данные детей; имя в рейтинге можно указать любое.</p>
@@ -80,10 +88,10 @@
 
   <section id="en" lang="en">
     <h1>Salih.kg Privacy Policy</h1>
-    <p class="muted">Effective 28 November 2026 (moderation and messages from the team added)</p>
+    <p class="muted">Effective 1 December 2026 (the «Daawat» section added)</p>
 
     <h2>In short</h2>
-    <p>Salih.kg is an app for dhikr, duas and hadith. It has no ads, no tracking and no analytics, and it does not collect contacts, location, e-mail or phone numbers — except a contact you choose to leave in "Write to us" to get a reply. Almost everything stays on your phone; only what the leaderboard needs reaches the server.</p>
+    <p>Salih.kg is an app for dhikr, duas and hadith. It has no ads, no tracking and no analytics, and it does not collect contacts, location, e-mail or phone numbers — except a contact you choose to leave in "Write to us" to get a reply, and your full name and phone number if you sign up for daawat yourself. Almost everything stays on your phone; only what the leaderboard needs reaches the server.</p>
 
     <h2>What we store on the server</h2>
     <p>For the leaderboard, the app creates an anonymous account and stores in Google Firebase (Cloud Firestore and Cloud Functions, region europe-west3, Frankfurt):</p>
@@ -102,6 +110,14 @@
     <ul>
       <li><b>"🤲 Amin"</b>: when you tap "Amin" under a post, we store a mark with your anonymous ID and the time, only so that each person counts once. Other users see only the total.</li>
       <li><b>Push notifications</b>: if you allow the app to send notifications, we store your phone's push token (a technical address for delivering notifications), the app language and whether "New posts" is on (off by default). The token is used for messages from the Salih.kg team and, if you turned them on, for new posts in your language. Notifications are delivered by Expo (650 Industries, Inc.) through Firebase Cloud Messaging (Google) on Android and the Apple Push Notification service on iPhone. Turning notifications off in the phone settings removes the token from the server.</li>
+    </ul>
+
+    <h2>Daawat</h2>
+    <p>Signing up for daawat (going out for 3 days, 40 days or 4 months) is optional. If you sign up, we store in Google Firebase (europe-west3 region) your <b>full name, phone number</b>, the terms you chose, the mosque you chose (or "Not in a mosque"), the app language, the time of the signup and your anonymous ID. This data is used only so that people from the same mosque can contact each other and arrange to go out.</p>
+    <ul>
+      <li><b>Who sees your full name and phone number:</b> daawat members of the same mosque (who signed up with that mosque too) and the Salih.kg team. Other users see only how many people signed up per mosque and a short name ("Azamat T.") with the terms.</li>
+      <li><b>If you are "Not in a mosque":</b> other users see only your short name and terms and can invite you to their mosque's group. Your full name and phone number become visible to that group only if you accept the invitation yourself. An invitation records which mosque it is from and who sent it (the inviter's short name).</li>
+      <li>The app asks for your consent before sending a signup. You can change or cancel it at any time: "Daawat" → "Edit" → "Cancel signup"; your full name and phone number are then deleted from the server at once.</li>
     </ul>
 
     <h2>Moderation and messages from the team</h2>
@@ -126,7 +142,7 @@
     <p>Google Firebase stores the data as a processor on our behalf: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>. Post notifications are delivered by Expo (<a href="https://expo.dev/privacy">expo.dev/privacy</a>) through Google and Apple. Support messages are delivered by Telegram. Data is encrypted in transit (HTTPS).</p>
 
     <h2>Retention and deletion</h2>
-    <p>Data is kept while your account exists. You can delete everything at any time in the app: <b>Settings → Delete account and data</b>. The leaderboard profile, the technical records, your mosque membership, your mosque and "Write to us" messages, your "Amin" marks, the push token, messages from the team and the anonymous account are removed from the server immediately, and the data on the phone is erased. If you have already uninstalled the app, write to us and we will delete it manually (see the <a href="../delete-account/">account deletion page</a>).</p>
+    <p>Data is kept while your account exists. You can delete everything at any time in the app: <b>Settings → Delete account and data</b>. The leaderboard profile, the technical records, your mosque membership, your mosque and "Write to us" messages, your "Amin" marks, the push token, messages from the team, your daawat signup and invitations and the anonymous account are removed from the server immediately, and the data on the phone is erased. If you have already uninstalled the app, write to us and we will delete it manually (see the <a href="../delete-account/">account deletion page</a>).</p>
 
     <h2>Children</h2>
     <p>The app is suitable for all ages. We do not knowingly collect personal data from children; any name can be used on the leaderboard.</p>
