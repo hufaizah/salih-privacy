@@ -19,10 +19,10 @@
 <body>
 <main>
   <h1>Политика конфиденциальности Salih.kg</h1>
-  <p class="muted">Действует с 1 декабря 2026 года (добавлены разделы «Даават», «Жалобы и скрытые пользователи» и общие счётчики использования) · <a href="#en">English version below</a></p>
+  <p class="muted">Действует с 15 декабря 2026 года (добавлены разделы «Публичный профиль», «Друзья и цели вдвоём», «Общие цели» и «Найти мечеть») · <a href="#ky">Кыргызча</a> · <a href="#en">English</a></p>
 
   <h2>Коротко</h2>
-  <p>Salih.kg — приложение для зикров, дуа и хадисов. В нём нет рекламы, нет отслеживания и аналитики, оно не собирает контакты, местоположение, e-mail или номер телефона — кроме контакта, который вы сами захотите оставить в «Написать нам», чтобы получить ответ, и ФИО с номером телефона, если вы сами запишетесь на даават. Почти всё хранится только на вашем телефоне. На сервер попадает только то, что нужно для рейтинга.</p>
+  <p>Salih.kg — приложение для зикров, дуа и хадисов. В нём нет рекламы, нет отслеживания и аналитики, оно не собирает контакты, местоположение, e-mail или номер телефона — кроме контакта, который вы сами захотите оставить в «Написать нам», чтобы получить ответ, и ФИО с номером телефона, если вы сами запишетесь на даават. Почти всё хранится только на вашем телефоне. На сервер попадает только то, что нужно для рейтинга, публичного профиля, друзей и общих целей.</p>
 
   <h2>Какие данные мы храним на сервере</h2>
   <p>Чтобы работал рейтинг, приложение создаёт анонимный аккаунт и хранит в Google Firebase (Cloud Firestore и Cloud Functions, регион europe-west3, Франкфурт):</p>
@@ -34,8 +34,16 @@
     <li><b>мечеть</b>, если вы сами в неё вступили, — чтобы считать общие награды мечети в рейтинге мечетей;</li>
     <li><b>сообщения «Не нашли свою мечеть?»</b>: название и адрес мечети и комментарий, которые вы написали. Их читает только команда Salih.kg, чтобы добавить мечеть в список. Контакты в них не нужны.</li>
   </ul>
-  <p>Если вы включили «скрыть меня из рейтинга», ваше имя и награды не видны другим пользователям (награды при этом входят в общий счёт вашей мечети).</p>
+  <p>Если вы включили «скрыть меня из рейтинга», ваши имя, награды и публичный профиль не видны другим пользователям, и найти вас по имени нельзя (награды при этом входят в общий счёт вашей мечети). Имя остаётся видно друзьям, которых вы уже добавили.</p>
   <p><b>Общие счётчики использования.</b> Раз в день приложение сообщает серверу, что его открыли и что сделан первый зикр за день, и тип сборки (из Google Play или тестовая). Сервер только прибавляет 1 к общему числу за этот день; ваш идентификатор, устройство и время при этом не сохраняются, и связать эти числа с вами нельзя.</p>
+
+  <h2>Публичный профиль</h2>
+  <p>Когда вы выбрали имя в рейтинге, у вас появляется публичный профиль. Его может открыть любой пользователь приложения, нажав на ваше имя. В нём видны: имя, награды, ваши задания на день, неделю и месяц («лестница») и какие из них выполнены, число пройденных дней, недель и месяцев, общее число зикров, дни подряд, число хатмов, полученные значки и число зикров по дням за последние 14 дней. Эти сведения считает ваш телефон и отправляет на сервер (Google Firebase, europe-west3). Настоящее имя, телефон и местоположение в профиль не входят.</p>
+  <p>Чтобы профиль никто не видел, включите «скрыть меня из рейтинга». Под чужим профилем можно нажать «Сделать дуа»: человек узнаёт только общее число таких дуа, но не то, кто их сделал. Чтобы засчитать одно дуа на человека в день, мы храним в вашем аккаунте список за последний день; другим он не виден.</p>
+  <h2>Друзья и цели вдвоём</h2>
+  <p>Дружить не обязательно. Заявку можно отправить из профиля человека или найдя его по точному имени в рейтинге; адресная книга телефона не используется. Мы храним список ваших друзей и заявок (анонимный идентификатор и имя в рейтинге, статус, время) и счётчик заявок за день. Список видите только вы; второй человек видит вас в своём списке. Если вы вместе с другом начали цель (например, 1 000 салаватов за неделю), мы храним её вид, срок, ваши имена и вклад каждого — это видно только вам двоим. Удалить друга, отменить заявку или выйти из цели можно в любой момент; запись при этом удаляется у обоих.</p>
+  <h2>Общие цели</h2>
+  <p>Общие цели создаёт команда Salih.kg, участвовать не обязательно. Когда вы нажимаете кнопку цели, приложение отправляет на сервер нажатия и паузы между ними: по ним сервер отличает человека от автокликера. Мы храним ваш вклад в каждую цель (его видите только вы), число нажатий за день и служебные сведения последней проверки. Другим видно только общее число, без имён.</p>
 
   <h2>Посты, «Аминь» и уведомления о постах</h2>
   <p>Посты в разделе «Посты» публикует команда Salih.kg; их тексты и фото хранятся в Google Firebase (Cloud Firestore и Cloud Storage) и открыты для чтения всем, без входа. Приложение сохраняет загруженные посты и фото на телефоне, чтобы их можно было читать без интернета.</p>
@@ -56,7 +64,7 @@
   <p>Чтобы рейтинг был честным, команда Salih.kg может за нарушения (накрутка наград, неприличное имя) исключить игрока из рейтинга на срок или навсегда, исправить его награды в рейтинге или сменить имя, а также написать ему сообщение. Сообщение хранится в вашем аккаунте, показывается в приложении (и приходит уведомлением, если они разрешены) и удаляется вместе с аккаунтом. Действия команды записываются в служебный журнал (анонимный идентификатор, действие, время), который удаляется через 12 месяцев. Приложение на телефоне при этом продолжает работать.</p>
 
   <h2>Жалобы и скрытые пользователи</h2>
-  <p>Нажав на чужое имя в рейтинге, среди участников мечети или в даавате, можно <b>пожаловаться</b> (оскорбительное имя, спам) или <b>скрыть пользователя</b>. Жалоба приходит команде Salih.kg и хранится 90 дней: анонимный идентификатор того, на кого пожаловались, причина и место. Кто пожаловался, не сохраняется (на вашем аккаунте хранится только счётчик жалоб за день, не больше 20). Жалобы проверяются в течение 24 часов; нарушителю меняют имя или исключают его из рейтинга. Список скрытых пользователей хранится только на вашем телефоне.</p>
+  <p>Нажав на чужое имя в рейтинге, в профиле, среди участников мечети или в даавате, можно <b>пожаловаться</b> (оскорбительное имя, спам) или <b>скрыть пользователя</b>. Жалоба приходит команде Salih.kg и хранится 90 дней: анонимный идентификатор того, на кого пожаловались, причина и место. Кто пожаловался, не сохраняется (на вашем аккаунте хранится только счётчик жалоб за день, не больше 20). Жалобы проверяются в течение 24 часов; нарушителю меняют имя или исключают его из рейтинга. Список скрытых пользователей хранится только на вашем телефоне.</p>
 
   <h2>Поддержка: «Написать нам» и Telegram-бот</h2>
   <p>Писать нам не обязательно. Если вы пишете, мы храним сообщения у себя в Google Firebase (тот же регион europe-west3) и пересылаем их команде Salih.kg в Telegram, чтобы ответить:</p>
@@ -67,17 +75,24 @@
   <p>Сообщения поддержки удаляются автоматически через 12 месяцев. Сообщения из приложения удаляются и раньше — вместе с аккаунтом. Чтобы удалить переписку с ботом раньше, напишите об этом боту или на почту ниже.</p>
 
   <h2>Что остаётся только на телефоне</h2>
-  <p>Прогресс зикров, статистика по дням, значки и уровень, ваши собственные зикры, избранное, учёт каза-намазов, чтение Корана (последнее место, закладки, прочитанные страницы и календарь чтения), настройки (язык, тема, размер текста, вибрация) и настройки уведомлений. Эти данные никуда не отправляются. Напоминания об азкарах, 700 зикрах и пятнице — локальные уведомления телефона, без push-сервера; время намазов для них считается на телефоне, без определения местоположения. Push с сервера приходит только о новых постах, если вы его включили.</p>
+  <p>Подробный журнал зикров и статистика по дням, ваши собственные зикры, избранное, учёт каза-намазов, прогресс уроков, чтение Корана (последнее место, закладки, прочитанные страницы и календарь чтения), настройки (язык, тема, размер текста, вибрация) и настройки уведомлений. Эти данные остаются на телефоне; на сервер уходят только итоги, перечисленные в разделах «Публичный профиль», «Друзья и цели вдвоём» и «Общие цели». Напоминания об азкарах, 700 зикрах и пятнице — локальные уведомления телефона, без push-сервера; время намазов для них считается на телефоне, без определения местоположения. Push с сервера приходит только о новых постах, если вы его включили.</p>
+  <h2>Местоположение и компас</h2>
+  <p>Время намазов на главном экране и направление на Киблу по умолчанию считаются для Бишкека. Если вы сами разрешите доступ к местоположению, приложение узнает координаты телефона (только когда оно открыто, без фона) и на самом телефоне посчитает время намазов, направление на Киблу и расстояние до мечетей. Мы не получаем ваши координаты: они не отправляются на наши серверы и никому не показываются. Чтобы показать название города, телефон передаёт координаты своему системному геокодеру (Apple на iPhone, Google на Android). На телефоне хранятся последнее место и название города — они удаляются вместе с аккаунтом. Компас использует датчики телефона и ничего не отправляет. Доступ можно отключить в настройках телефона в любой момент — тогда снова используется Бишкек.</p>
+  <h2>Найти мечеть</h2>
+  <p>Список мечетей и намазкан составлен по открытым данным Муфтията Кыргызстана (mosque.muftiyat.kg) и встроен в приложение: поиск и сортировка по расстоянию работают на телефоне, запросов о вас никуда не уходит. Карту показывает Apple Maps на iPhone и Google Maps на Android: эти сервисы загружают участок карты, который вы смотрите, и, как любой сайт, видят IP-адрес и технические сведения об устройстве. Кнопка «Открыть на карте» передаёт выбранному приложению карт только место мечети. Действуют политики <a href="https://www.apple.com/legal/privacy/data/en/apple-maps/">Apple Maps</a> и <a href="https://policies.google.com/privacy">Google</a>.</p>
+
+  <p>Чтение Корана (аудио) воспроизводится из нашего хранилища Cloudflare R2: приложение запрашивает только файл нужного аята, без ваших данных; Cloudflare, как любой сайт, видит IP-адрес запроса.</p>
+  <p>Сборники хадисов скачиваются по разделам при первом открытии — с jsDelivr или GitHub (открытый набор hadith-api) — и хранятся на телефоне. В запросе только адрес файла, без ваших данных; эти сервисы, как любой сайт, видят IP-адрес запроса.</p>
   <p>Тексты Корана и переводов встроены в приложение. Раз в неделю приложение спрашивает у QuranEnc.com (источник переводов) номер последней версии перевода, чтобы сообщить о новой. В этом запросе нет ваших данных — только название перевода; QuranEnc.com, как любой сайт, видит IP-адрес запроса.</p>
 
   <h2>Зачем</h2>
-  <p>Только чтобы показывать рейтинг и защищать его от накрутки. Мы не продаём и не передаём данные третьим лицам, не используем их для рекламы и не строим профили пользователей.</p>
+  <p>Только чтобы работали рейтинг, публичный профиль, друзья и общие цели, чтобы защищать их от накрутки и чтобы отвечать вам. Мы не продаём и не передаём данные третьим лицам, не используем их для рекламы и не составляем рекламных профилей.</p>
 
   <h2>Кто обрабатывает данные</h2>
   <p>Данные хранит Google Firebase как обработчик по нашему поручению. Подробнее: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>. Уведомления о постах доставляет Expo (<a href="https://expo.dev/privacy">expo.dev/privacy</a>) через Google и Apple. Сообщения поддержки доставляет Telegram. Данные передаются в зашифрованном виде (HTTPS).</p>
 
   <h2>Сколько храним и как удалить</h2>
-  <p>Данные хранятся, пока существует ваш аккаунт. Удалить всё можно в любой момент в приложении: <b>Настройки → Удалить аккаунт и данные</b>. Профиль в рейтинге, служебные сведения, членство в мечети, ваши сообщения о мечетях и «Написать нам», отметки «Аминь», push-токен, сообщения от команды, заявка на даават и приглашения и анонимный аккаунт удаляются с сервера сразу, а данные на телефоне стираются. Если приложение уже удалено с телефона, напишите нам — удалим вручную (инструкция: <a href="../delete-account/">страница удаления аккаунта</a>).</p>
+  <p>Данные хранятся, пока существует ваш аккаунт. Удалить всё можно в любой момент в приложении: <b>Настройки → Удалить аккаунт и данные</b>. Профиль в рейтинге и публичный профиль, списки друзей и заявок (вы исчезаете и из списков друзей), цели вдвоём, ваш вклад в общие цели (общее число остаётся без связи с вами), служебные сведения, членство в мечети, ваши сообщения о мечетях и «Написать нам», отметки «Аминь», push-токен, сообщения от команды, заявка на даават и приглашения и анонимный аккаунт удаляются с сервера сразу, а данные на телефоне стираются. Если приложение уже удалено с телефона, напишите нам — удалим вручную (инструкция: <a href="../delete-account/">страница удаления аккаунта</a>).</p>
 
   <h2>Дети</h2>
   <p>Приложение подходит для любого возраста. Мы не собираем сознательно персональные данные детей; имя в рейтинге можно указать любое.</p>
@@ -90,12 +105,101 @@
 
   <hr>
 
+  <section id="ky" lang="ky">
+  <h1>Salih.kg купуялуулук саясаты</h1>
+  <p class="muted">2026-жылдын 15-декабрынан тарта күчүндө («Ачык профиль», «Достор жана экөө биргеликтеги максаттар», «Жалпы максаттар» жана «Мечит табуу» бөлүмдөрү кошулду)</p>
+
+  <h2>Кыскача</h2>
+  <p>Salih.kg — зикирлер, дубалар жана хадистер үчүн тиркеме. Анда жарнама, көз салуу жана аналитика жок, ал байланыштарды, жайгашкан жерди, e-mail же телефон номерин чогултпайт — жооп алуу үчүн «Бизге жазуу» бөлүмүндө өзүңүз калтыргыңыз келген байланыштан жана эгер өзүңүз дааватка жазылсаңыз, аты-жөнүңүз менен телефон номериңизден тышкары. Дээрлик баары сиздин телефонуңузда гана сакталат. Серверге рейтинг, ачык профиль, достор жана жалпы максаттар үчүн керектүү гана маалыматтар түшөт.</p>
+
+  <h2>Серверде кандай маалыматтарды сактайбыз</h2>
+  <p>Рейтинг иштеши үчүн тиркеме анонимдүү аккаунт түзүп, Google Firebase (Cloud Firestore жана Cloud Functions, europe-west3 региону, Франкфурт) кызматында төмөнкүлөрдү сактайт:</p>
+  <ul>
+    <li><b>анонимдүү идентификатор</b> — сиздин атыңызга, телефонуңузга же e-mail дарегиңизге байланышпаган кокустан тандалган номер;</li>
+    <li><b>рейтингдеги ысым</b>, аны сиз өзүңүз тандайсыз (каалаган ысымды көрсөтсө болот, чыныгы атыңыз болушу шарт эмес);</li>
+    <li>жума, ай жана бардык убакыт ичиндеги <b>сыйлыктардын суммасы</b> жана «мени рейтингден жашыруу» белгиси;</li>
+    <li><b>сыйлыктарды калыс эсептөө үчүн кызматтык маалыматтар</b>: кайсы зикирлер, хадистер жана дубалар аяктаганы жана качан аяктаганы (башталуу жана аяктоо убактысы), күнүмдүк чектөө, күнүмдүк сыйлык күндөрү;</li>
+    <li><b>мечит</b>, эгер ага өзүңүз кошулсаңыз — мечиттер рейтингинде мечиттин жалпы сыйлыктарын эсептөө үчүн;</li>
+    <li><b>«Өз мечитиңизди таппадыңызбы?» билдирүүлөрү</b>: сиз жазган мечиттин аталышы, дареги жана комментарий. Аларды тизмеге мечитти кошуу үчүн Salih.kg командасы гана окуйт. Ал жерде байланыш маалыматтары талап кылынбайт.</li>
+  </ul>
+  <p>Эгер «мени рейтингден жашыруу» баскычын күйгүзсөңүз, сиздин ысымыңыз, сыйлыктарыңыз жана ачык профилиңиз башка колдонуучуларга көрүнбөйт жана сизди ысымыңыз боюнча табууга болбойт (мында сыйлыктар мечитиңиздин жалпы эсебине кирет). Ысым сиз буга чейин кошкон досторуңузга көрүнө берет.</p>
+  <p><b>Колдонуунун жалпы эсептегичтери.</b> Күнүнө бир жолу тиркеме серверге анын ачылганын, күн ичиндеги алгачкы зикир жасалганын жана түзүм түрүн (Google Play’денби же тесттикпи) билдирет. Сервер ошол күндүн жалпы санына 1ди гана кошот; мында сиздин идентификаторуңуз, түзмөгүңүз жана убактыңыз сакталбайт жана бул сандарды сиз менен байланыштыруу мүмкүн эмес.</p>
+
+  <h2>Ачык профиль</h2>
+  <p>Рейтингдеги ысымды тандаганыңызда, сизде ачык профиль пайда болот. Аны тиркеменин каалаган колдонуучусу сиздин ысымыңызды басып ача алат. Анда төмөнкүлөр көрүнөт: ысым, сыйлыктар, күн, жума жана ай үчүн тапшырмаларыңыз («тепкич») жана алардын кайсынысы аткарылганы, өтүлгөн күндөрдүн, жумалардын жана айлардын саны, зикирлердин жалпы саны, катары менен болгон күндөр, хатмдардын саны, алынган белгилер жана акыркы 14 күндөгү күндөр боюнча зикирлердин саны. Бул маалыматтарды сиздин телефонуңуз эсептеп, серверге (Google Firebase, europe-west3) жөнөтөт. Чыныгы аты-жөнүңүз, телефонуңуз жана жайгашкан жериңиз профилге кирбейт.</p>
+  <p>Профилди эч ким көрбөшү үчүн «мени рейтингден жашыруу» баскычын күйгүзүңүз. Башка бирөөнүн профилинин астынан «Дуба кылуу» баскычын басса болот: ал адам мындай дубалардын жалпы санын гана билет, бирок аларды ким кылганын билбейт. Күнүнө бир адамга бир дубаны эсепке алуу үчүн, биз сиздин аккаунтуңузда акыркы күндүн тизмесин сактайбыз; ал башкаларга көрүнбөйт.</p>
+  <h2>Достор жана экөө биргеликтеги максаттар</h2>
+  <p>Дос болуу милдеттүү эмес. Достук сурамды адамдын профилинен же аны рейтингдеги так ысымы боюнча таап жөнөтүүгө болот; телефондун дарек китеби колдонулбайт. Биз сиздин досторуңуздун жана достук сурамдардын тизмесин (анонимдүү идентификатор жана рейтингдеги ысым, статус, убакыт) жана бир күндөгү достук сурамдардын эсептегичин сактайбыз. Тизмени сиз гана көрөсүз; экинчи адам сизди өзүнүн тизмесинен көрөт. Эгер досуңуз менен бирге максат баштасаңыз (мисалы, бир жумада 1 000 салават), биз анын түрүн, мөөнөтүн, экөөңүздүн ысымдарыңызды жана ар бириңиздин салымыңызды сактайбыз — бул экөөңүзгө гана көрүнөт. Каалаган убакта досту өчүрүүгө, достук сурамды жокко чыгарууга же максаттан чыгууга болот; мында жазуу экөөңүздөн тең өчүрүлөт.</p>
+  <h2>Жалпы максаттар</h2>
+  <p>Жалпы максаттарды Salih.kg командасы түзөт, катышуу милдеттүү эмес. Максат баскычын басканыңызда, тиркеме серверге басууларды жана алардын ортосундагы тынымдарды жөнөтөт: алар боюнча сервер адамды автокликерден айырмалайт. Биз ар бир максатка кошкон салымыңызды (аны сиз гана көрөсүз), бир күндөгү басуулардын санын жана акыркы текшерүүнүн кызматтык маалыматтарын сактайбыз. Башкаларга ысымдарсыз жалпы сан гана көрүнөт.</p>
+
+  <h2>Посттор, «Амин» жана посттор тууралуу билдирмелер</h2>
+  <p>«Посттор» бөлүмүндөгү постторду Salih.kg командасы жарыялайт; алардын тексттери жана сүрөттөрү Google Firebase (Cloud Firestore жана Cloud Storage) кызматында сакталат жана кирүүсүз баарына окуу үчүн ачык. Тиркеме жүктөлгөн постторду жана сүрөттөрдү интернетсиз окууга мүмкүн болушу үчүн телефондо сактайт.</p>
+  <ul>
+    <li><b>«🤲 Амин»</b>: посттун астындагы «Амин» баскычын басканыңызда, биз сиздин анонимдүү идентификаторуңуз жана убактыңыз жазылган белгини сактайбыз — бир адамга бир «Амин» эсептөө үчүн гана. Башка колдонуучуларга жалпы сан гана көрүнөт.</li>
+    <li><b>Push-билдирмелер</b>: эгер сиз тиркемеге билдирмелерди жиберүүгө уруксат берсеңиз, биз телефондун push-токенин (билдирмелерди жеткирүү үчүн кызматтык дарек), тиркеменин тилин жана «Жаңы посттор» күйгүзүлгөн-күйгүзүлбөгөнү тууралуу белгини (баштапкы абалда өчүрүлгөн) сактайбыз. Токен Salih.kg командасынан келген билдирүүлөр үчүн жана — эгер аларды күйгүзгөн болсоңуз — сиздин тилиңиздеги жаңы посттор тууралуу билдирмелер үчүн керек. Билдирмелерди Expo (650 Industries, Inc.) кызматы Android’де Firebase Cloud Messaging (Google) аркылуу жана iPhone’до Apple Push Notification service аркылуу жеткирет. Телефондун жөндөөлөрүнөн билдирмелерге тыюу салсаңыз, токен серверден өчүрүлөт.</li>
+  </ul>
+
+  <h2>Даават</h2>
+  <p>Дааватка жазылуу (3 күнгө, 40 күнгө же 4 айга чыгуу) милдеттүү эмес. Эгер сиз жазылсаңыз, биз Google Firebase’де (europe-west3 региону) сиздин <b>аты-жөнүңүздү, телефон номериңизди</b>, тандалган мөөнөттөрдү, тандалган мечитиңизди (же «Мечитте турбайм» деген белгини), тиркеменин тилин, өтүнмөнүн убактысын жана анонимдүү идентификаторуңузду сактайбыз. Бул маалыматтар бир мечиттеги адамдар бири-бири менен байланышып, чыгуу боюнча макулдашуусу үчүн гана керек.</p>
+  <ul>
+    <li><b>Аты-жөнүңүздү жана номериңизди ким көрөт:</b> ошол эле мечиттин даават катышуучулары (алар да ушул мечитке жазылышкан) жана Salih.kg командасы. Башка колдонуучуларга мечиттер боюнча жазылгандардын саны жана мөөнөттөрү менен кыскартылган аты («Азамат Т.») гана көрүнөт.</li>
+    <li><b>Эгер сиз «Мечитте турбайм» десеңиз:</b> башка колдонуучулар кыскартылган атыңызды жана мөөнөттөрдү гана көрүп, сизди өз мечитинин тобуна чакыра алышат. Аты-жөнүңүз жана номериңиз мечиттин тобуна чакырууну өзүңүз кабыл алганыңызда гана көрүнөт. Чакырууда ал кайсы мечиттен жана кимден экени (чакырган адамдын кыскартылган аты) сакталат.</li>
+    <li>Өтүнмө жөнөтөрдөн мурун тиркеме сиздин макулдугуңузду сурайт. Өтүнмөнү каалаган убакта өзгөртүүгө же жокко чыгарууга болот: «Даават» → «Өзгөртүү» → «Өтүнмөнү жокко чыгаруу» — ошондо аты-жөнүңүз жана номериңиз серверден дароо өчүрүлөт.</li>
+  </ul>
+
+  <h2>Модерация жана командадан билдирүүлөр</h2>
+  <p>Рейтинг калыс болушу үчүн Salih.kg командасы бузуулар үчүн (сыйлыктарды жасалма көбөйтүү, адепсиз ат) оюнчуну рейтингден убактылуу же биротоло четтете алат, анын рейтингдеги сыйлыктарын оңдой алат же атын өзгөртө алат, ошондой эле ага билдирүү жаза алат. Билдирүү сиздин аккаунтуңузда сакталат, тиркемеде көрсөтүлөт (жана эгер уруксат берилсе, билдирүү катары келет) жана аккаунт менен бирге өчүрүлөт. Команданын аракеттери кызматтык журналга жазылат (анонимдүү идентификатор, аракет, убакыт), ал 12 айдан кийин өчүрүлөт. Бул учурда телефондогу тиркеме иштей берет.</p>
+
+  <h2>Даттануулар жана жашырылган колдонуучулар</h2>
+  <p>Рейтингдеги, профилдеги, мечиттин катышуучуларынын арасындагы же дааваттагы башка бирөөнүн атын басып, <b>даттанууга</b> (кемсинткен ат, спам) же <b>колдонуучуну жашырууга</b> болот. Даттануу Salih.kg командасына келип түшөт жана 90 күн сакталат: кимге даттанылганынын анонимдүү идентификатору, себеби жана орду. Ким даттанганы сакталбайт (сиздин аккаунтуңузда бир күндөгү даттануулардын эсептегичи гана сакталат, 20дан ашпайт). Даттануулар 24 сааттын ичинде текшерилет; бузуучунун аты өзгөртүлөт же ал рейтингден четтетилет. Жашырылган колдонуучулардын тизмеси сиздин телефонуңузда гана сакталат.</p>
+
+  <h2>Колдоо: «Бизге жазуу» жана Telegram-бот</h2>
+  <p>Бизге жазуу милдеттүү эмес. Эгер сиз жазсаңыз, биз билдирүүлөрдү өзүбүздө, Google Firebase’де (ошол эле europe-west3 региону) сактайбыз жана жооп берүү үчүн Salih.kg командасынын Telegram’ына жөнөтөбүз:</p>
+  <ul>
+    <li><b>Тиркемедеги «Бизге жазуу»</b>: билдирүүнүн түрү (суроо, ката, сунуш), сиздин текстиңиз, тиркеменин тили жана анын версиясы, сиздин анонимдүү идентификаторуңуз жана рейтингдеги атыңыз, ошондой эле жооп берүү үчүн байланыш (WhatsApp, Telegram, телефон номери же почта) — эгер аны өзүңүз көрсөтсөңүз гана. Бул талаа милдеттүү эмес, жана биз аны билдирүүңүзгө жооп берүү үчүн гана колдонобуз;</li>
+    <li><b>Telegram’дагы колдоо боту</b>: сиздин Telegram ID, Telegram профилиңиздеги атыңыз жана @username’иңиз, тандалган тил, билдирүүнүн түрү, сиздин билдирүүлөрүңүздүн жана биздин жоопторубуздун тексти. Сүрөттөр жана файлдар Telegram аркылуу жөнөтүлөт жана Telegram серверлеринде калат; бизде алардын кызматтык номери гана сакталат. Telegram’ды колдонуу <a href="https://telegram.org/privacy">Telegram саясаты</a> менен жөнгө салынат.</li>
+  </ul>
+  <p>Колдоо билдирүүлөрү 12 айдан кийин автоматтык түрдө өчүрүлөт. Тиркемеден келген билдирүүлөр андан эрте эле — аккаунт менен бирге өчүрүлөт. Бот менен жазышууну эртерээк өчүрүү үчүн ботко же төмөнкү почтага жазыңыз.</p>
+
+  <h2>Телефондо гана эмнелер калат</h2>
+  <p>Зикирлердин толук журналы жана күндөр боюнча статистика, сиздин өзүңүздүн зикирлериңиз, тандалгандар, каза-намаздардын эсеби, сабактардын жүрүшү, Куран окуу (акыркы орун, кыстармалар, окулган беттер жана окуу календары), жөндөөлөр (тил, тема, тексттин өлчөмү, дирилдөө) жана билдирмелердин жөндөөлөрү. Бул маалыматтар телефондо калат; серверге «Ачык профиль», «Достор жана экөө биргеликтеги максаттар» жана «Жалпы максаттар» бөлүмдөрүндө саналган жыйынтыктар гана кетет. Азкарлар, 700 зикир жана жума тууралуу эскертмелер — push-сервери жок, телефондун локалдык билдирмелери; алар үчүн намаз убакыттары жайгашкан жерди аныктабастан телефондо эсептелет. Серверден push-билдирме сиз аны күйгүзгөн учурда, жаңы посттор тууралуу гана келет.</p>
+  <h2>Жайгашкан жер жана компас</h2>
+  <p>Башкы экрандагы намаз убакыттары жана Кыбыла багыты демейки боюнча Бишкек үчүн эсептелет. Эгер жайгашкан жерге кирүүгө өзүңүз уруксат берсеңиз, тиркеме телефондун координаттарын алат (ал ачык турганда гана, фондо эмес) жана телефондун өзүндө намаз убакыттарын, Кыбыла багытын жана мечиттерге чейинки аралыкты эсептейт. Биз сиздин координаттарыңызды албайбыз: алар биздин серверлерге жөнөтүлбөйт жана эч кимге көрсөтүлбөйт. Шаардын аталышын көрсөтүү үчүн телефон координаттарды өзүнүн системалык геокодерине (iPhone’до Apple, Android’де Google) өткөрүп берет. Телефондо акыркы орун жана шаардын аталышы сакталат — алар аккаунт менен бирге өчүрүлөт. Компас телефондун датчиктерин колдонот жана эч нерсе жөнөтпөйт. Кирүү уруксатын каалаган убакта телефондун жөндөөлөрүнөн өчүрүүгө болот — анда кайра Бишкек колдонулат.</p>
+  <h2>Мечит табуу</h2>
+  <p>Мечиттердин жана намазканалардын тизмеси Кыргызстан Муфтиятынын ачык маалыматтары (mosque.muftiyat.kg) боюнча түзүлгөн жана тиркемеге орнотулган: издөө жана аралык боюнча иреттөө телефондо иштейт, сиз тууралуу эч жакка суроо-талап кетпейт. Картаны iPhone’до Apple Maps, ал эми Android’де Google Maps көрсөтөт: бул кызматтар сиз карап жаткан картанын бөлүгүн жүктөйт жана ар кандай сайт сыяктуу эле IP-даректи жана түзмөк тууралуу техникалык маалыматтарды көрөт. «Картадан ачуу» баскычы тандалган карта тиркемесине мечиттин жайгашкан жерин гана өткөрүп берет. <a href="https://www.apple.com/legal/privacy/data/en/apple-maps/">Apple Maps</a> жана <a href="https://policies.google.com/privacy">Google</a> саясаттары колдонулат.</p>
+
+  <p>Куран окуу (аудио) биздин Cloudflare R2 сактагычыбыздан ойнотулат: тиркеме сиздин маалыматтарыңызсыз эле керектүү аяттын файлын гана сурайт; Cloudflare, ар кандай сайт сыяктуу эле, суроо-талаптын IP-дарегин көрөт.</p>
+  <p>Хадистер жыйнактары биринчи жолу ачылганда бөлүмдөр боюнча — jsDelivr же GitHub (hadith-api ачык топтому) аркылуу — жүктөлүп алынат жана телефондо сакталат. Суроо-талапта сиздин маалыматтарыңызсыз файлдын дареги гана болот; бул кызматтар, ар кандай сайт сыяктуу эле, суроо-талаптын IP-дарегин көрөт.</p>
+  <p>Курандын тексттери жана котормолору тиркемеге орнотулган. Аптасына бир жолу тиркеме жаңы котормо тууралуу кабарлоо үчүн QuranEnc.com’дон (котормолордун булагы) котормонун акыркы версиясынын номерин сурайт. Бул суроо-талапта сиздин маалыматтарыңыз жок — котормонун аталышы гана; QuranEnc.com, ар кандай сайт сыяктуу эле, суроо-талаптын IP-дарегин көрөт.</p>
+
+  <h2>Эмне үчүн</h2>
+  <p>Рейтинг, ачык профиль, достор жана жалпы максаттар иштеши үчүн, аларды жасалма көбөйтүүдөн коргоо үчүн жана сизге жооп берүү үчүн гана. Биз маалыматтарды сатпайбыз жана үчүнчү жактарга өткөрүп бербейбиз, аларды жарнама үчүн колдонбойбуз жана жарнамалык профилдерди түзбөйбүз.</p>
+
+  <h2>Маалыматтарды ким иштетет</h2>
+  <p>Маалыматтарды биздин тапшырмабыз боюнча иштетүүчү катары Google Firebase сактайт. Толугураак: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>. Посттор тууралуу билдирмелерди Google жана Apple аркылуу Expo (<a href="https://expo.dev/privacy">expo.dev/privacy</a>) жеткирет. Колдоо билдирүүлөрүн Telegram жеткирет. Маалыматтар шифрленген түрдө (HTTPS) өткөрүлөт.</p>
+
+  <h2>Канча убакыт сактайбыз жана кантип өчүрүү керек</h2>
+  <p>Маалыматтар сиздин аккаунтуңуз бар болгон убакта сакталат. Баарын каалаган убакта тиркемеден өчүрүүгө болот: <b>Жөндөөлөр → Аккаунтту жана маалыматтарды өчүрүү</b>. Рейтингдеги профиль жана ачык профиль, достордун жана сурамдардын тизмелери (сиз достордун тизмесинен да жок болосуз), экөө биргеликтеги максаттар, жалпы максаттарга кошкон салымыңыз (жалпы сан сиз менен байланышсыз калат), кызматтык маалыматтар, мечиттеги мүчөлүк, мечиттер тууралуу билдирүүлөрүңүз жана «Бизге жазуу», «Аминь» белгилери, push-токен, командадан келген билдирүүлөр, дааватка өтүнмө жана чакыруулар, ошондой эле анонимдүү аккаунт серверден дароо өчүрүлөт, ал эми телефондогу маалыматтар тазаланат. Эгер тиркеме телефондон мурда эле өчүрүлгөн болсо, бизге жазыңыз — кол менен өчүрүп беребиз (нускама: <a href="../delete-account/">аккаунтту өчүрүү барагы</a>).</p>
+
+  <h2>Балдар</h2>
+  <p>Тиркеме бардык курактагылар үчүн ылайыктуу. Биз балдардын жеке маалыматтарын атайылап чогултпайбыз; рейтингде каалаган атты көрсөтүүгө болот.</p>
+
+  <h2>Өзгөрүүлөр</h2>
+  <p>Эгер саясат өзгөрсө, биз бул баракты жана жогорудагы датаны жаңыртабыз.</p>
+
+  <h2>Байланыштар</h2>
+  <p>Маалыматтар боюнча суроолор жана өчүрүү тууралуу сурамдар: Telegram’дагы биздин бот <a href="https://t.me/salihkg_bot">@salihkg_bot</a> же <b>salih.app.kg@gmail.com</b> почтасы.</p>
+  </section>
+
+  <hr>
+
   <section id="en" lang="en">
     <h1>Salih.kg Privacy Policy</h1>
-    <p class="muted">Effective 1 December 2026 (the «Daawat» and «Reports and hidden users» sections and overall usage counts added)</p>
+    <p class="muted">Effective as of December 15, 2026 (added sections "Public profile", "Friends and goals for two", "Common goals" and "Find a mosque")</p>
 
     <h2>In short</h2>
-    <p>Salih.kg is an app for dhikr, duas and hadith. It has no ads, no tracking and no analytics, and it does not collect contacts, location, e-mail or phone numbers — except a contact you choose to leave in "Write to us" to get a reply, and your full name and phone number if you sign up for daawat yourself. Almost everything stays on your phone; only what the leaderboard needs reaches the server.</p>
+    <p>Salih.kg is an app for dhikr, duas and hadith. It has no ads, no tracking and no analytics, and it does not collect contacts, location, e-mail or phone numbers — except a contact you choose to leave in "Write to us" to get a reply, and your full name and phone number if you sign up for daawat yourself. Almost everything stays on your phone; only what the leaderboard, the public profile, friends and common goals need reaches the server.</p>
 
     <h2>What we store on the server</h2>
     <p>For the leaderboard, the app creates an anonymous account and stores in Google Firebase (Cloud Firestore and Cloud Functions, region europe-west3, Frankfurt):</p>
@@ -107,8 +211,16 @@
       <li><b>your mosque</b>, if you joined one, to add up the mosque's rewards in the mosque leaderboard;</li>
       <li><b>"Can't find your mosque?" messages</b>: the mosque name, address and comment you wrote. Only the Salih.kg team reads them, to add the mosque to the list. No contact details are needed.</li>
     </ul>
-    <p>If you choose to hide yourself, your name and rewards are not shown to other users (your rewards still count towards your mosque's total).</p>
+    <p>If you turned on "hide me from the leaderboard", your name, rewards, and public profile are not visible to other users, and you cannot be found by name (rewards still count towards your mosque's total score). Your name remains visible to friends you have already added.</p>
     <p><b>Overall usage counts.</b> Once a day the app tells the server that it was opened and that the first dhikr of the day was made, along with the type of build (from Google Play or a test build). The server only adds 1 to that day's total; your ID, device and the time are not stored, and the numbers cannot be linked to you.</p>
+
+    <h2>Public profile</h2>
+    <p>When you choose a name on the leaderboard, you get a public profile. Any app user can open it by tapping your name. It displays: name, rewards, your daily, weekly, and monthly tasks ("ladder") and which of them are completed, the number of completed days, weeks, and months, the total number of dhikr, streak days, the number of complete Quran readings (khatm), earned badges, and the daily dhikr count for the last 14 days. This data is calculated by your phone and sent to the server (Google Firebase, europe-west3). Your real name, phone number, and location are not included in the profile.</p>
+    <p>If you do not want anyone to see your profile, turn on "hide me from the leaderboard". Under someone else's profile, you can tap "Make dua": the person only learns the total number of such duas, but not who made them. To count one dua per person per day, we store a list for the last day in your account; it is not visible to others.</p>
+    <h2>Friends and goals for two</h2>
+    <p>Adding friends is optional. A request can be sent from a person's profile or by finding them by their exact name on the leaderboard; the phone's address book is not used. We store your list of friends and requests (anonymous identifier and leaderboard name, status, time) and a daily request counter. Only you see the list; the other person sees you in their list. If you and a friend have started a goal together (for example, 1,000 salawat in a week), we store its type, deadline, your names, and each person's contribution — this is visible only to the two of you. You can remove a friend, cancel a request, or leave a goal at any time; the record is then deleted for both users.</p>
+    <h2>Common goals</h2>
+    <p>Common goals are created by the Salih.kg team, participation is optional. When you tap the goal button, the app sends taps and pauses between them to the server: based on these, the server distinguishes a human from an auto-clicker. We store your contribution to each goal (only you see it), the number of taps per day, and technical details of the last check. Others only see the total number, without names.</p>
 
     <h2>Posts, "Amin" and post notifications</h2>
     <p>Posts in the "Posts" section are published by the Salih.kg team; their text and photos are stored in Google Firebase (Cloud Firestore and Cloud Storage) and anyone can read them without signing in. The app keeps loaded posts and photos on the phone so they can be read offline.</p>
@@ -129,7 +241,7 @@
     <p>To keep the leaderboard fair, the Salih.kg team may, for a violation (inflated rewards, an offensive name), remove a player from the leaderboard for a time or for good, correct their leaderboard rewards or change their name, and send them a message. A message is kept in your account, shown in the app (and sent as a notification if notifications are allowed) and deleted with the account. The team's actions are recorded in a service log (anonymous ID, action, time) that is deleted after 12 months. The app on the phone keeps working.</p>
 
     <h2>Reports and hidden users</h2>
-    <p>By tapping someone else's name in the leaderboard, a mosque's members or daawat, you can <b>report</b> it (offensive name, spam) or <b>hide the user</b>. A report goes to the Salih.kg team and is kept for 90 days: the anonymous ID of the reported user, the reason and the place. Who reported is not stored (your account only keeps a daily count, at most 20). Reports are reviewed within 24 hours; the user's name is changed or they are removed from the leaderboard. The list of hidden users stays on your phone only.</p>
+    <p>By tapping someone else's name on the leaderboard, in a profile, among a mosque's members, or in daawat, you can <b>report</b> it (offensive name, spam) or <b>hide the user</b>. A report goes to the Salih.kg team and is kept for 90 days: the anonymous ID of the reported user, the reason and the place. Who reported is not stored (your account only keeps a daily count, at most 20). Reports are reviewed within 24 hours; the user's name is changed or they are removed from the leaderboard. The list of hidden users stays on your phone only.</p>
 
     <h2>Support: "Write to us" and the Telegram bot</h2>
     <p>Writing to us is optional. If you do, we store the messages in Google Firebase (the same europe-west3 region) and forward them to the Salih.kg team on Telegram so we can answer:</p>
@@ -140,17 +252,24 @@
     <p>Support messages are deleted automatically after 12 months. Messages from the app are deleted earlier together with your account. To have your bot conversation deleted sooner, ask the bot or write to the e-mail below.</p>
 
     <h2>What stays on your phone</h2>
-    <p>Dhikr progress, daily statistics, badges and level, your own dhikr, favorites, the qaza prayer tracker, Quran reading (last place, bookmarks, pages read and the reading calendar), settings (language, theme, text size, haptics) and notification settings. This data is never sent anywhere. Reminders for adhkar, the 700 dhikr and Friday are local phone notifications with no push server; the prayer times for them are calculated on the phone, without your location. The only push from the server is about new posts, if you turned it on.</p>
+    <p>A detailed dhikr log and daily statistics, your own dhikr, favorites, qaza prayer tracking, lesson progress, Quran reading (last position, bookmarks, pages read and the reading calendar), settings (language, theme, text size, vibration), and notification settings. This data remains on the phone; only the totals listed in the "Public profile", "Friends and goals for two", and "Common goals" sections are sent to the server. Reminders for adhkar, the 700 dhikr and Friday are local phone notifications with no push server; the prayer times for them are calculated on the phone, without your location. The only push from the server is about new posts, if you turned it on.</p>
+    <h2>Location and compass</h2>
+    <p>Prayer times on the main screen and the Qibla direction are calculated for Bishkek by default. If you grant location access yourself, the app will find the phone's coordinates (only when it is open, without background access) and calculate prayer times, the Qibla direction, and the distance to mosques right on the phone. We do not receive your coordinates: they are not sent to our servers and are not shown to anyone. To show the city name, the phone transmits coordinates to its system geocoder (Apple on iPhone, Google on Android). The last location and city name are stored on the phone — they are deleted along with the account. The compass uses the phone's sensors and sends nothing. Access can be disabled in the phone settings at any time — then Bishkek is used again.</p>
+    <h2>Find a mosque</h2>
+    <p>The list of mosques and prayer rooms is compiled from open data of the Muftiyat of Kyrgyzstan (mosque.muftiyat.kg) and built into the app: search and sorting by distance work on the phone, no request about you is sent anywhere. The map is displayed by Apple Maps on iPhone and Google Maps on Android: these services load the section of the map you are viewing and, like any website, see your IP address and technical device details. The "Open in maps" button passes only the mosque's location to the selected map application. The <a href="https://www.apple.com/legal/privacy/data/en/apple-maps/">Apple Maps</a> and <a href="https://policies.google.com/privacy">Google</a> policies apply.</p>
+
+    <p>Quran recitation (audio) is streamed from our Cloudflare R2 storage: the app requests only the file of the ayah, none of your data; like any website, Cloudflare sees the request's IP address.</p>
+    <p>Hadith collections are downloaded section by section the first time you open them — from jsDelivr or GitHub (the open hadith-api dataset) — and kept on the phone. The request carries only the file address, none of your data; like any website, these services see the request's IP address.</p>
     <p>The Quran and its translations are built into the app. Once a week the app asks QuranEnc.com (the source of the translations) for the latest version number of a translation, to tell you about a new one. The request carries none of your data, only the translation's name; like any website, QuranEnc.com sees the request's IP address.</p>
 
     <h2>Why</h2>
-    <p>Only to show the leaderboard and protect it from cheating. We do not sell or share data with third parties, do not use it for advertising and do not build user profiles.</p>
+    <p>Only for the leaderboard, public profile, friends, and common goals to work, to protect them from cheating, and to respond to you. We do not sell or transfer data to third parties, do not use it for advertising, and do not build advertising profiles.</p>
 
     <h2>Who processes the data</h2>
     <p>Google Firebase stores the data as a processor on our behalf: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>. Post notifications are delivered by Expo (<a href="https://expo.dev/privacy">expo.dev/privacy</a>) through Google and Apple. Support messages are delivered by Telegram. Data is encrypted in transit (HTTPS).</p>
 
     <h2>Retention and deletion</h2>
-    <p>Data is kept while your account exists. You can delete everything at any time in the app: <b>Settings → Delete account and data</b>. The leaderboard profile, the technical records, your mosque membership, your mosque and "Write to us" messages, your "Amin" marks, the push token, messages from the team, your daawat signup and invitations and the anonymous account are removed from the server immediately, and the data on the phone is erased. If you have already uninstalled the app, write to us and we will delete it manually (see the <a href="../delete-account/">account deletion page</a>).</p>
+    <p>Data is kept while your account exists. You can delete everything at any time in the app: <b>Settings → Delete account and data</b>. Your leaderboard profile and public profile, the lists of friends and requests (you also disappear from friends' lists), goals for two, your contribution to common goals (the total number remains without a connection to you), the technical records, your mosque membership, your mosque and "Write to us" messages, your "Amin" marks, the push token, messages from the team, your daawat signup and invitations and the anonymous account are removed from the server immediately, and the data on the phone is erased. If you have already uninstalled the app, write to us and we will delete it manually (see the <a href="../delete-account/">account deletion page</a>).</p>
 
     <h2>Children</h2>
     <p>The app is suitable for all ages. We do not knowingly collect personal data from children; any name can be used on the leaderboard.</p>
